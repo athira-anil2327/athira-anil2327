@@ -9,6 +9,16 @@
 
 ---
 
+## Highlights
+
+<p align="center">
+  <a href="https://athira-anil-portfolio.vercel.app">
+    <img src="highlights.png" alt="Home page of Athira Anil's portfolio website" width="800"/>
+  </a>
+</p>
+
+<p align="center"><a href="https://athira-anil-portfolio.vercel.app">Visit my portfolio</a></p>
+
 ## About
 
 I am a B.Tech Computer Science Engineering student at Saintgits College of Engineering, working mainly on computer vision, deep learning, LLM applications and automation. I like building systems that start with a real problem and end up being useful.
