@@ -9,15 +9,11 @@
 
 ---
 
-## Highlights
-
 <p align="center">
   <a href="https://athira-anil-portfolio.vercel.app">
     <img src="highlights.png" alt="Home page of Athira Anil's portfolio website" width="800"/>
   </a>
 </p>
-
-<p align="center"><a href="https://athira-anil-portfolio.vercel.app">Visit my portfolio</a></p>
 
 ## About
 
@@ -26,7 +22,7 @@ I am a B.Tech Computer Science Engineering student at Saintgits College of Engin
 - **Honours:** Machine Learning
 - **Minor:** Computational Mathematics & Applications
 - **Micro Specialization:** Data & Computer Communications
-- **GPA:** 8.57 / 10 (until S6)
+- **GPA:** 8.63 / 10 (until S7)
 - **Expected graduation:** March 2027
 
 ## Experience
@@ -68,8 +64,6 @@ May – July 2025
 | First Prize | Realm Hack, National Level Hackathon | RakshakNet |
 | First Prize | EVOKE Project Expo, Venture '26 (National Level) | Thalir |
 | Third Prize | HackAthena'26, National Level | Saavthan |
-
-*All with Team Laddu.*
 
 ## Tech Stack
 
